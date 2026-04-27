@@ -15,8 +15,8 @@ public class Main {
         System.out.print("c: ");
         c = sc.nextInt();
 
-        x1 = (b + (int)Math.sqrt((b*b)-(4*a*c))) / (2*a);
-        x2 = (b - (int)Math.sqrt((b*b)-(4*a*c))) / (2*a);
+        x1 = (-b + (int)Math.sqrt((b*b)-(4*a*c))) / (2*a);
+        x2 = (-b - (int)Math.sqrt((b*b)-(4*a*c))) / (2*a);
 
         System.out.println("x1: " + x1);
         System.out.println("x2: " + x2);
